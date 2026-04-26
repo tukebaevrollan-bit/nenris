@@ -1,0 +1,659 @@
+@import url('https://fonts.googleapis.com/css2?family=Badeen+Display&family=Chokokutai&family=Russo+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Badeen+Display&family=Chokokutai&family=Coming+Soon&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Russo+One&display=swap');
+
+.highlight1{
+    font-family: 'Russo One', sans-serif;
+    color:#2194FF;
+}
+
+.highlight2{
+    font-family: 'Russo One', sans-serif;
+    color:#2194FF;
+}
+
+.phone{
+    font-family: 'Russo One', sans-serif;
+    color: #F1F1F1;
+}
+
+.subtext{
+    font-family: 'Open Sans', sans-serif;
+    color: #2194FF;
+}
+
+.e1{
+   font-family: 'Open Sans', sans-serif;
+   color: #F1F1F1; 
+}
+
+.e2{
+   font-family: 'Open Sans', sans-serif;
+   color: #F1F1F1; 
+}
+
+.highlight3{
+    font-family: 'Russo One', sans-serif;
+    color: #F1F1F1;
+}
+
+.highlight4{
+    font-family: 'Russo One', sans-serif;
+    color: #F1F1F1;
+}
+
+.small-text{
+    font-family: 'Open Sans', sans-serif;
+    color: #F1F1F1;
+}
+
+.v1{
+    font-family: 'Russo One', sans-serif;
+    color: #2194FF;
+}
+
+.pro{
+    font-family: 'Russo One', sans-serif;
+    color: #F1F1F1;
+}
+
+.price-val{
+    font-family: 'Russo One', sans-serif;
+    color: #2194FF;
+}
+
+.desc{
+    font-family: 'Open Sans', sans-serif;
+    color: #F1F1F1;
+}
+
+.pro2{
+    font-family: 'Russo One', sans-serif;
+    color: #F1F1F1;
+}
+
+.section-title{
+    font-family: 'Russo One', sans-serif;
+    color: #F1F1F1;
+}
+
+.percent{
+    font-family: 'Russo One', sans-serif;
+    color: #F1F1F1;
+}
+
+.label{
+    font-family: 'Russo One', sans-serif;
+    color: #F1F1F1;
+
+}
+
+.six{
+    font-family: 'Russo One', sans-serif;
+    color: #F1F1F1;
+}
+
+.accent-text{
+    font-family: 'Russo One', sans-serif;
+    color: #2194FF;
+}
+
+.main-title{
+    font-family: 'Russo One', sans-serif;
+    color: #2194FF;
+}
+
+:root {
+    --bg-dark: #121921;
+    --bg-card: #F1F1F133;
+    --accent-blue: #2194FF;
+    --text-white: #ffffff;
+    --text-gray: #a0a0a0;
+}
+
+.xd {
+    position: relative;
+    top: -20px;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.six {
+    margin-left: 50px; 
+}
+
+.qq {
+  padding-left: 160px;    /* слева */
+  padding-right: 50px;   /* справа */
+
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(18, 25, 33, 0.8), rgba(18, 25, 33, 0.8)), url('hero-bg.jpg');
+    background-size: cover;
+    padding: 40px 0;
+}
+
+.T {
+    color: #2194FF;;
+}
+
+.T2 {
+    color: #F1F1F1;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.logo {
+    font-weight: 900;
+    font-size: 24px;
+}
+
+.Line {
+    padding-left: 7px;
+}
+
+.zd {
+    padding-left: 7px;
+}
+
+.zapravka {
+    padding-left: 0px;    /* слева */
+  padding-right: 40px;   /* справа */
+
+}
+
+.logo span {
+    color: var(--accent-blue);
+}
+
+.phone {
+    font-weight: 700;
+    font-size: 20px;
+    display: block;
+}
+
+.zz2 {
+    padding-left: 10px;    /* слева */
+  padding-right: 20px;   /* справа */
+}
+
+.zz3 {
+    margin-left: -1px;
+}
+
+.zz4 {
+    padding-left: 300px;    /* слева */
+}
+
+.zz5 {
+    padding-left: 20px;    /* слева */
+}
+
+.zz6 {
+    padding-left: 10px;    /* слева */
+}
+
+.c1 {
+    padding-left: 90px;    /* слева */
+}
+
+
+.hero-content {
+    display: flex;
+    align-items: center;
+}
+
+
+h1 {
+    font-size: 43px;
+    margin-bottom: 10px;
+}
+
+.hero-image {
+     width: 300px;        /* размер */
+  height: 200px;       /* размер */
+  position: relative;  /* включаем движение */
+  left: 100px;         /* двигаем вправо */
+}
+
+.highlight3 {
+    color: #F1F1F1;
+}
+
+.highlight4 {
+    color: #F1F1F1;
+}
+
+
+
+
+.btn-main {
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: -20px;
+}
+
+/* Pricing */
+.pricing {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 30px;
+    align-items: center;
+    margin-top: 50px;
+}
+
+
+.price-val {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--accent-blue);
+}
+
+.btn-order {
+    border: 2px solid var(--accent-blue);
+    background: transparent;
+    color: var(--accent-blue);
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Features */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 60px;
+}
+
+.feature-item {
+    text-align: center;
+}
+
+.feature-item .icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* Volume Tabs */
+.volume-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 40px 0;
+}
+
+.tab {
+    background: #2a3541;
+    border: none;
+    color: white;
+    padding: 19px 21px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: var(--accent-blue);
+}
+
+.volume-display {
+    text-align: center;
+}
+
+.volume-display img {
+    max-width: 100%;
+    margin-bottom: 30px;
+}
+
+/* Основной блок: сдвигает всё содержимое вправо и задает общие стили */
+.content-block {
+  margin-left: 80px;      /* ВОТ ЭТА СТРОКА ДВИГАЕТ ВЕСЬ БЛОК НАПРАВО */
+  font-family: Arial, sans-serif; /* Похожий на картинку шрифт */
+  color: #fff;            /* Белый текст */
+  padding: 30px;          /* Отступы от края фона */
+  display: inline-block;  /* Чтобы фон не растягивался на весь экран */
+}
+
+/* Стили заголовка: он стоит сверху, не мешая нижним элементам */
+.section-title {
+  font-size: 20px;
+  font-weight: normal;   /* На картинке шрифт не жирный */
+  margin-bottom: 20px;   /* Отступ от заголовка вниз до цифр */
+  letter-spacing: 0.5px; /* Немного разредим буквы */
+}
+
+/* Эта строка делает магию: выстраивает 3 элемента в ряд */
+.ratio-row {
+  display: flex;
+  align-items: center;   /* Выравнивает цифры и линию по центру их высоты */
+}
+
+/* Центрирует текст внутри каждого блока с цифрами */
+.ratio-item {
+  text-align: center;
+}
+
+/* Стили для больших цифр */
+.percent {
+  font-size: 52px;       /* Крупный размер для 80% / 20% */
+  font-weight: bold;
+  line-height: 1;        /* Чтобы не было лишнего места вокруг цифр */
+}
+
+/* Стили для подписей (пропана / бутана) */
+.label {
+  font-size: 16px;
+  text-transform: uppercase; /* Все буквы заглавные */
+  margin-top: 5px;       /* Маленький отступ сверху от цифры */
+  opacity: 0.9;          /* Чуть-чуть приглушим цвет */
+}
+
+/* Настройки для вашей картинки-линии */
+.divider-line {
+  height: 65px;          /* Отрегулируйте высоту под ваш SVG */
+  margin: 0 35px;        /* Задает горизонтальное расстояние вокруг линии */
+  display: block;
+}
+
+/* Контейнер для трех стрелок */
+.arrows-container {
+  display: flex;
+  flex-direction: column; /* Магия: выстраивает элементы в колонку */
+  align-items: center;   
+  
+  
+  /* margin-left: 100px; */
+
+  
+}
+
+
+.arrow-img {
+  width: 60px;  
+  height: auto; 
+  display: block; 
+  
+
+  filter: drop-shadow(0 0 10px rgba(0, 225, 255, 0.7)); 
+  
+  
+  margin-bottom: -15px; 
+}
+
+/* Последней стрелке отступ не нужен */
+.arrow-img:last-child {
+  margin-bottom: 0;
+}
+
+/* Сначала делаем все стрелки тусклыми */
+.arrow-img {
+  opacity: 0.3;
+  transition: opacity 0.3s ease; /* Плавное изменение */
+}
+
+/* Создаем анимацию загорания */
+@keyframes arrow-wave {
+  0%   { opacity: 0.3; filter: drop-shadow(0 0 5px rgba(0, 225, 255, 0.3)); }
+  50%  { opacity: 1;   filter: drop-shadow(0 0 15px rgba(0, 225, 255, 1)); }
+  100% { opacity: 0.3; filter: drop-shadow(0 0 5px rgba(0, 225, 255, 0.3)); }
+}
+
+/* Применяем анимацию к каждой стрелке с разной задержкой */
+.arrow-1 { animation: arrow-wave 1.5s infinite 0.0s; }
+.arrow-2 { animation: arrow-wave 1.5s infinite 0.2s; }
+.arrow-3 { animation: arrow-wave 1.5s infinite 0.4s; }
+
+
+.banner-container {
+  display: flex;
+  align-items: center; 
+  padding: 40px;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+
+.truck-image {
+  height: 250px;      
+  width: auto;         
+  margin-right: 40px;  
+  display: block;
+}
+
+
+.text-block {
+  flex: 1;             
+}
+
+
+.main-text {
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.4;   
+  margin-bottom: 15px; 
+}
+
+
+.accent-text {
+  color: #2194FF;  
+}
+
+/* Синяя полоса снизу */
+.accent-bar {
+  background-color: #2194FF; /* Голубой фон */
+  color: #F1F1F1;        
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase; /* Все буквы заглавные */
+  border-radius: 0px;  /* Скругление углов */
+  display: inline-block; /* Полоса не на всю ширину */
+}
+
+.gas-selection {
+  background: #1a1a1a;
+  padding: 40px;
+  text-align: center; /* Центрирует заголовок, табы и картинки */
+  font-family: sans-serif;
+  color: white;
+}
+
+.main-title {
+  color: #2194FF;
+;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+/* Контейнер для верхних табов */
+.tabs-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.tab-item {
+  background: #444;
+  padding: 10px 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  min-width: 120px;
+}
+
+.tab-item.active {
+  background: #2194FF;
+}
+
+.tab-name { font-size: 12px; }
+.tab-value { font-size: 16px; font-weight: bold; }
+
+/* Картинка машины */
+.truck-img {
+  max-width: 550px;
+  width: 100%;
+  height: auto;
+  margin-bottom: 30px;
+}
+
+/* Стили для твоей картинки-кнопки */
+.order-img {
+  width: 300px;  /* Настрой ширину под свою картинку */
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+/* Эффект нажатия (необязательно) */
+.order-img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.footer-form-section {
+    background-color: #000;
+    color: #fff;
+    padding: 60px 20px;
+    font-family: sans-serif;
+}
+
+.container { max-width: 1100px; margin: 0 auto; }
+
+/* Форма и Менеджер */
+.callback-flex { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 50px; }
+.form-container { width: 50%; }
+.form-container h2 { font-size: 20px; margin-bottom: 20px; text-transform: uppercase; }
+
+.qa-form input, .qa-form textarea {
+    width: 100%;
+    background: #222;
+    border: none;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.blue-round-btn {
+    background: #2194FF;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Карточка менеджера */
+.manager-card { position: relative; width: 300px; }
+.manager-img { width: 100%; border-radius: 20px; display: block; }
+.manager-badge {
+    position: absolute;
+    bottom: 20px;
+    left: -20px;
+    background: #F1F1F1;
+    padding: 10px 20px;
+    border-radius: 8px;
+    color: #fff;
+}
+
+/* Логотипы */
+/* Контейнер для всех карточек */
+.logos-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;           /* Расстояние между карточками */
+    flex-wrap: wrap;     /* Чтобы переносились на мобилках */
+    padding: 40px 20px;
+    background: #000;    /* Черный фон как на фото */
+}
+
+/* Отдельная белая карточка для каждого логотипа */
+.logo-card {
+    background-color: #fff;
+    padding: 10px 20px;
+    border-radius: 22px; /* Скругление каждой карточки */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 120px;    /* Одинаковая ширина для всех */
+    height: 50px;        /* Одинаковая высота */
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+}
+
+/* Настройка самих изображений внутри карточек */
+.logo-card img {
+    max-height: 30px;    /* Чтобы логотипы не были слишком большими */
+    max-width: 100%;
+    object-fit: contain;
+    filter: contrast(1.1); /* Чтобы лого были четче */
+}
+
+/* Адаптив для маленьких экранов */
+@media (max-width: 768px) {
+    .logo-card {
+        min-width: 100px;
+        padding: 8px 15px;
+    }
+}
+
+
+
+
+
+/* Кнопка заказа в центре */
+.cta-center { text-align: center; margin-bottom: 60px; }
+.cta-center h3 { color: #00d9ff; margin-bottom: 20px; text-transform: uppercase; }
+.order-gas-btn {
+    background: #2194FF;
+    border: none;
+    padding: 15px 50px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Белая карточка с картой */
+.white-map-card {
+    background: #fff;
+    color: #000;
+    border-radius: 40px;
+    display: flex;
+    overflow: hidden;
+    min-height: 400px;
+}
+.map-info { padding: 50px; flex: 1; }
+.map-info h2 { color: #0084ff; margin-bottom: 10px; }
+.map-box { flex: 1.5; background: #eee; }
+
+.contact-item { margin-top: 25px; }
+.contact-item strong { color: #0084ff; display: block; font-size: 12px; }
